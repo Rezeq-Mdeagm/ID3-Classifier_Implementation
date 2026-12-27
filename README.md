@@ -19,3 +19,12 @@ The data file contains both continuous and categorical attributes.
               
 3) Train : A file containing records used to build the classifier.
 4) Test  : A file that contains records that you will need to classify .
+
+
+## Example
+
+Information gain of the ten strongest attributes in `train.csv`, with numeric attributes split into 7 bins:
+
+![Bar chart of information gain per attribute](docs/images/information-gain.png)
+
+The data is the Bank Marketing dataset by Moro et al. (2011).
